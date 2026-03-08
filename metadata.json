@@ -1,0 +1,5 @@
+{
+  "name": "Cognitive Load Estimator",
+  "description": "A research-oriented application that measures mental effort during digital tasks by analyzing interaction patterns like scroll speed, click frequency, and idle pauses.",
+  "requestFramePermissions": []
+}
